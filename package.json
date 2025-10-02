@@ -1,0 +1,24 @@
+{
+  "name": "taylor-swift-song-ranker",
+  "version": "1.0.0",
+  "description": "An application to rank favorite Taylor Swift songs.",
+  "main": "src/app.ts",
+  "scripts": {
+    "start": "ts-node src/app.ts",
+    "serve": "npx http-server public -c-1",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "typescript": "^4.5.4",
+    "ts-node": "^10.4.0",
+    "jest": "^27.0.6",
+    "ts-jest": "^27.0.6"
+  },
+  "devDependencies": {
+    "@types/jest": "^27.0.1",
+    "@types/node": "^18.0.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}

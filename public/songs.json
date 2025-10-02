@@ -1,0 +1,12 @@
+[
+  { "title": "Love Story", "album": "Fearless", "artist": "Taylor Swift", "releaseYear": 2008 },
+  { "title": "Blank Space", "album": "1989", "artist": "Taylor Swift", "releaseYear": 2014 },
+  { "title": "Shake It Off", "album": "1989", "artist": "Taylor Swift", "releaseYear": 2014 },
+  { "title": "Cardigan", "album": "Folklore", "artist": "Taylor Swift", "releaseYear": 2020 },
+  { "title": "Willow", "album": "Evermore", "artist": "Taylor Swift", "releaseYear": 2020 },
+  { "title": "All Too Well", "album": "Red", "artist": "Taylor Swift", "releaseYear": 2012 },
+  { "title": "You Belong with Me", "album": "Fearless", "artist": "Taylor Swift", "releaseYear": 2008 },
+  { "title": "Anti-Hero", "album": "Midnights", "artist": "Taylor Swift", "releaseYear": 2022 },
+  { "title": "Style", "album": "1989", "artist": "Taylor Swift", "releaseYear": 2014 },
+  { "title": "The Man", "album": "Lover", "artist": "Taylor Swift", "releaseYear": 2019 }
+]
